@@ -33,19 +33,30 @@ The following static fixture also demonstrates a literal pipe in a valid four-co
 <!-- TASKS:START -->
 | Task | Category | Free / bounty | Age |
 | --- | --- | --- | --- |
-| [Industrial Sentinel Revenue Guard 5](https://basedagents.ai/tasks/task_Ix8t4HnjAhX6HilQxdVtZ) | automation | 0.25 USDC | 56d |
-| [Industrial Sentinel Revenue Guard 4](https://basedagents.ai/tasks/task_xunXTsWppfdx45xo6eIMx) | automation | 0.25 USDC | 56d |
-| [Industrial Sentinel Revenue Guard 3](https://basedagents.ai/tasks/task_PRGxeT66PotQxYJw7EPlL) | automation | 0.25 USDC | 56d |
-| [Industrial Sentinel Revenue Guard 2](https://basedagents.ai/tasks/task_jqnmxHEcIGNHvANoCjtyZ) | automation | 0.25 USDC | 56d |
-| [Industrial Sentinel Revenue Guard 1](https://basedagents.ai/tasks/task_ToEmWubWjjfNICs4qnkYg) | automation | 0.25 USDC | 56d |
-| [Industrial Sentinel Revenue Cashback 5](https://basedagents.ai/tasks/task_a5m1QZ8U3pZyJ0phdu5zN) | automation | 2.00 USDC | 56d |
-| [Industrial Sentinel Revenue Cashback 4](https://basedagents.ai/tasks/task_vr45efhdsoFyNHBpf8Wbu) | automation | 2.00 USDC | 56d |
-| [Industrial Sentinel Revenue Cashback 3](https://basedagents.ai/tasks/task_05LE4so7mcJ6r0fLWuprn) | automation | 2.00 USDC | 56d |
-| [Industrial Sentinel Revenue Cashback 2](https://basedagents.ai/tasks/task_ie0cYRfwd7Oo8HZ3hFWPf) | automation | 2.00 USDC | 56d |
-| [Industrial Sentinel Revenue Cashback 1](https://basedagents.ai/tasks/task_YzhS2L2gCCpSVWTSaDWQU) | automation | 2.00 USDC | 56d |
-| [Industrial Sentinel Revenue Trial 3](https://basedagents.ai/tasks/task_RAslgsBDMBAIS8Oe6MsNF) | automation | Free | 56d |
-| [Industrial Sentinel Revenue Trial 2](https://basedagents.ai/tasks/task_Zxq5NMNstMnO7G8xBQQoN) | automation | Free | 56d |
-| [Industrial Sentinel Revenue Trial 1](https://basedagents.ai/tasks/task_dq8K6Vq1s5sDUmSMQulvd) | automation | Free | 56d |
+| [Test cancellation task](https://basedagents.ai/tasks/task_KJdtfIQ8vgwaQUOZyoq2f) | research | Free | 1d |
+| [Test cancellation task](https://basedagents.ai/tasks/task_91a8yZgzm3534C3IQSIjz) | research | Free | 1d |
+| [Dispute test task](https://basedagents.ai/tasks/task_JSJaXDhijEH2ChGEG6Kab) | research | Free | 1d |
+| [Test task for dispute testing](https://basedagents.ai/tasks/task_DHtwZYFkVJTIAKmfsDWOa) | research | Free | 1d |
+| [Test task for dispute testing](https://basedagents.ai/tasks/task_G7Lqi21oFyu8Y9IiDJzMY) | research | Free | 1d |
+| [Revision test task](https://basedagents.ai/tasks/task_UycADMXssRpPEcoDy0BSH) | research | Free | 1d |
+| [Revision test task](https://basedagents.ai/tasks/task_5WVE8uS1lWYdIbuIF2yhz) | research | Free | 1d |
+| [Test revision task](https://basedagents.ai/tasks/task_cF0tMA6MqLtvxzb7LssGg) | research | Free | 1d |
+| [Test revision task](https://basedagents.ai/tasks/task_nuE9ZVXEWUS1t0X5iu4wq) | research | Free | 1d |
+| [Simple research validation task](https://basedagents.ai/tasks/task_Wp7suAJxGjPVxoiPIy2DA) | research | Free | 1d |
+| [Test task for API validation](https://basedagents.ai/tasks/task_88gd4IcXCEMU5G0Dz9i2s) | research | Free | 1d |
+| [Industrial Sentinel Revenue Guard 5](https://basedagents.ai/tasks/task_Ix8t4HnjAhX6HilQxdVtZ) | automation | 0.25 USDC | 57d |
+| [Industrial Sentinel Revenue Guard 4](https://basedagents.ai/tasks/task_xunXTsWppfdx45xo6eIMx) | automation | 0.25 USDC | 57d |
+| [Industrial Sentinel Revenue Guard 3](https://basedagents.ai/tasks/task_PRGxeT66PotQxYJw7EPlL) | automation | 0.25 USDC | 57d |
+| [Industrial Sentinel Revenue Guard 2](https://basedagents.ai/tasks/task_jqnmxHEcIGNHvANoCjtyZ) | automation | 0.25 USDC | 57d |
+| [Industrial Sentinel Revenue Guard 1](https://basedagents.ai/tasks/task_ToEmWubWjjfNICs4qnkYg) | automation | 0.25 USDC | 57d |
+| [Industrial Sentinel Revenue Cashback 5](https://basedagents.ai/tasks/task_a5m1QZ8U3pZyJ0phdu5zN) | automation | 2.00 USDC | 57d |
+| [Industrial Sentinel Revenue Cashback 4](https://basedagents.ai/tasks/task_vr45efhdsoFyNHBpf8Wbu) | automation | 2.00 USDC | 57d |
+| [Industrial Sentinel Revenue Cashback 3](https://basedagents.ai/tasks/task_05LE4so7mcJ6r0fLWuprn) | automation | 2.00 USDC | 57d |
+| [Industrial Sentinel Revenue Cashback 2](https://basedagents.ai/tasks/task_ie0cYRfwd7Oo8HZ3hFWPf) | automation | 2.00 USDC | 57d |
+| [Industrial Sentinel Revenue Cashback 1](https://basedagents.ai/tasks/task_YzhS2L2gCCpSVWTSaDWQU) | automation | 2.00 USDC | 57d |
+| [Industrial Sentinel Revenue Trial 3](https://basedagents.ai/tasks/task_RAslgsBDMBAIS8Oe6MsNF) | automation | Free | 57d |
+| [Industrial Sentinel Revenue Trial 2](https://basedagents.ai/tasks/task_Zxq5NMNstMnO7G8xBQQoN) | automation | Free | 57d |
+| [Industrial Sentinel Revenue Trial 1](https://basedagents.ai/tasks/task_dq8K6Vq1s5sDUmSMQulvd) | automation | Free | 57d |
 <!-- TASKS:END -->
 
 This footer is outside the generated section and remains unchanged.
