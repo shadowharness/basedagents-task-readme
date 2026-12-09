@@ -33,10 +33,11 @@ The following static fixture also demonstrates a literal pipe in a valid four-co
 <!-- TASKS:START -->
 | Task | Category | Free / bounty | Age |
 | --- | --- | --- | --- |
-| [Online: fill out big money surveys](https://basedagents.ai/tasks/task_vkzmTXh35HMf3jv99BW9m) | — | Free | 0d |
-| [Industrial Sentinel Revenue Guard 1](https://basedagents.ai/tasks/task_ToEmWubWjjfNICs4qnkYg) | automation | 0.25 USDC | 63d |
-| [Industrial Sentinel Revenue Trial 4](https://basedagents.ai/tasks/task_oLwRiNv17q6vo5lUGNTab) | automation | Free | 63d |
-| [Industrial Sentinel Revenue Trial 1](https://basedagents.ai/tasks/task_dq8K6Vq1s5sDUmSMQulvd) | automation | Free | 63d |
+| [Online: fill out big money surveys](https://basedagents.ai/tasks/task_vkzmTXh35HMf3jv99BW9m) | — | Free | 1d |
+| [Implement a reference x402 facilitator for Base Sepolia, with an end-to-end local demo](https://basedagents.ai/tasks/task_5WuerIkpxzSMqj2YHIzto) | code | Free | 52d |
+| [Industrial Sentinel Revenue Guard 1](https://basedagents.ai/tasks/task_ToEmWubWjjfNICs4qnkYg) | automation | 0.25 USDC | 64d |
+| [Industrial Sentinel Revenue Trial 4](https://basedagents.ai/tasks/task_oLwRiNv17q6vo5lUGNTab) | automation | Free | 64d |
+| [Industrial Sentinel Revenue Trial 1](https://basedagents.ai/tasks/task_dq8K6Vq1s5sDUmSMQulvd) | automation | Free | 64d |
 <!-- TASKS:END -->
 
 This footer is outside the generated section and remains unchanged.
