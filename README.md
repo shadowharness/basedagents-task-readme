@@ -33,10 +33,9 @@ The following static fixture also demonstrates a literal pipe in a valid four-co
 <!-- TASKS:START -->
 | Task | Category | Free / bounty | Age |
 | --- | --- | --- | --- |
-| [Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)](https://basedagents.ai/tasks/task_VGefDslFqDFkxJfrOidkI) | automation | 0.25 USDC | 4d |
-| [Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)](https://basedagents.ai/tasks/task_1DHaZZ5cbAuTh2iAdhyPk) | automation | 0.25 USDC | 4d |
-| [Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)](https://basedagents.ai/tasks/task_5qsq0r40NPwM8tdg2Qd2f) | automation | 0.25 USDC | 4d |
-| [Industrial Sentinel Revenue Guard 1](https://basedagents.ai/tasks/task_ToEmWubWjjfNICs4qnkYg) | automation | 0.25 USDC | 68d |
+| [Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)](https://basedagents.ai/tasks/task_1DHaZZ5cbAuTh2iAdhyPk) | automation | 0.25 USDC | 5d |
+| [Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)](https://basedagents.ai/tasks/task_5qsq0r40NPwM8tdg2Qd2f) | automation | 0.25 USDC | 5d |
+| [Industrial Sentinel Revenue Guard 1](https://basedagents.ai/tasks/task_ToEmWubWjjfNICs4qnkYg) | automation | 0.25 USDC | 69d |
 <!-- TASKS:END -->
 
 This footer is outside the generated section and remains unchanged.
