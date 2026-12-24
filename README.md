@@ -33,7 +33,6 @@ The following static fixture also demonstrates a literal pipe in a valid four-co
 <!-- TASKS:START -->
 | Task | Category | Free / bounty | Age |
 | --- | --- | --- | --- |
-| [Join a site as an outside client and return the call log as JSON (free task, reputation only)](https://basedagents.ai/tasks/task_kwZDaV9gLJ2kdv6puvt5T) | research | Free | 0d |
 | [Industrial Sentinel Revenue Guard 1](https://basedagents.ai/tasks/task_ToEmWubWjjfNICs4qnkYg) | automation | 0.25 USDC | 79d |
 <!-- TASKS:END -->
 
