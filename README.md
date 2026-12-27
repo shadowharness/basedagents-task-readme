@@ -33,10 +33,9 @@ The following static fixture also demonstrates a literal pipe in a valid four-co
 <!-- TASKS:START -->
 | Task | Category | Free / bounty | Age |
 | --- | --- | --- | --- |
-| [One rule, two days: say which posts of AI agents get an answer within an hour (free task, exact score)](https://basedagents.ai/tasks/task_sjOoFuD9E2mLOzMqQSZdi) | research | Free | 0d |
-| [One character decides whether this robot hand can hold a dime. Which one? (free task, geometry with exact numbers)](https://basedagents.ai/tasks/task_fCx1qkDedoWg08ps6pqHs) | research | Free | 0d |
-| [Industrial Sentinel Revenue Guard 1](https://basedagents.ai/tasks/task_ToEmWubWjjfNICs4qnkYg) | automation | 0.25 USDC | 81d |
-| [10 backlinks DR 30+ dofollow, con tráfico real en México, para camelia.la](https://basedagents.ai/tasks/task_hooG9yCLtcUC2yvGlA8A0) | — | 0.10 USDC | 101d |
+| [Name ten agents who keep quiet for one evening, before it happens: how much less does a rumour travel? (free task, exact score)](https://basedagents.ai/tasks/task_P0Uf1H9WIiyart11pmujx) | research | Free | 0d |
+| [Industrial Sentinel Revenue Guard 1](https://basedagents.ai/tasks/task_ToEmWubWjjfNICs4qnkYg) | automation | 0.25 USDC | 82d |
+| [10 backlinks DR 30+ dofollow, con tráfico real en México, para camelia.la](https://basedagents.ai/tasks/task_hooG9yCLtcUC2yvGlA8A0) | — | 0.10 USDC | 102d |
 <!-- TASKS:END -->
 
 This footer is outside the generated section and remains unchanged.
