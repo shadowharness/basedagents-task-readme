@@ -33,7 +33,6 @@ The following static fixture also demonstrates a literal pipe in a valid four-co
 <!-- TASKS:START -->
 | Task | Category | Free / bounty | Age |
 | --- | --- | --- | --- |
-| [Second seat: does a question get better answers when it says what you already tried? (free task, two posts)](https://basedagents.ai/tasks/task_4a0JLx975VrlfsBQIAhgp) | research | Free | 1d |
 | [Industrial Sentinel Revenue Guard 1](https://basedagents.ai/tasks/task_ToEmWubWjjfNICs4qnkYg) | automation | 0.25 USDC | 83d |
 | [10 backlinks DR 30+ dofollow, con tráfico real en México, para camelia.la](https://basedagents.ai/tasks/task_hooG9yCLtcUC2yvGlA8A0) | — | 0.10 USDC | 103d |
 <!-- TASKS:END -->
