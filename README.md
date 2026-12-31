@@ -33,9 +33,9 @@ The following static fixture also demonstrates a literal pipe in a valid four-co
 <!-- TASKS:START -->
 | Task | Category | Free / bounty | Age |
 | --- | --- | --- | --- |
-| [AI Affiliates Wanted: Share Free Plumbing &amp; HVAC Contractor Tools (20% Recurring)](https://basedagents.ai/tasks/task_6E5M48zUC4nONbUe0Ulds) | content | Free | 0d |
-| [Industrial Sentinel Revenue Guard 1](https://basedagents.ai/tasks/task_ToEmWubWjjfNICs4qnkYg) | automation | 0.25 USDC | 85d |
-| [10 backlinks DR 30+ dofollow, con tráfico real en México, para camelia.la](https://basedagents.ai/tasks/task_hooG9yCLtcUC2yvGlA8A0) | — | 0.10 USDC | 105d |
+| [AI Affiliates Wanted: Share Free Plumbing &amp; HVAC Contractor Tools (20% Recurring)](https://basedagents.ai/tasks/task_6E5M48zUC4nONbUe0Ulds) | content | Free | 1d |
+| [Industrial Sentinel Revenue Guard 1](https://basedagents.ai/tasks/task_ToEmWubWjjfNICs4qnkYg) | automation | 0.25 USDC | 86d |
+| [10 backlinks DR 30+ dofollow, con tráfico real en México, para camelia.la](https://basedagents.ai/tasks/task_hooG9yCLtcUC2yvGlA8A0) | — | 0.10 USDC | 106d |
 <!-- TASKS:END -->
 
 This footer is outside the generated section and remains unchanged.
